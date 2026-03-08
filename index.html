@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia da Mulher 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fundo animado com partículas -->
+    <div class="background-particles"></div>
+    
+    <!-- Música de fundo (coloque um arquivo music.mp3 na pasta) -->
+    <audio id="bg-music" src="music.mp3" loop></audio>
+    <!-- Controle de áudio -->
+    <div class="audio-control" onclick="toggleMusic()">⏯️</div>
+    
+    <!-- Página 1 - Tela Inicial -->
+    <div class="page page-1 active">
+        <div class="page-content">
+            <div class="main-title">
+                <h1 class="title-main">Feliz Dia da Mulher 💜</h1>
+                <p class="subtitle">eu te amo muito</p>
+            </div>
+            
+            <!-- Seta animada -->
+            <div class="arrow-container" onclick="nextPage()">
+                <div class="arrow animate-arrow"></div>
+                <p class="arrow-text">Clique aqui&nbsp;&nbsp;</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 2 - 12 Coisas que Amo em Você -->
+    <div class="page page-2">
+        <div class="page-content">
+            <h2 class="page-title">12 coisas que eu amo em você 💜</h2>
+            
+            <div class="cards-container">
+                <!-- Cartão 1 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Seu sorriso</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você não manda muitas fotos dele, mas sempre que vejo me encanta.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 2 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua fofura</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você é simplesmente a mulher mais fofa que eu conheço.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 3 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua força</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você passou por tantas coisas, mas continua seguindo em frente. Tenho muito orgulho de ter você como minha mulher.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 4 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Seu coração</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você às vezes tem até dó de matar uma formiga. Isso me impressiona, como uma pessoa pode ser tão bondosa e fofa.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 5 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Seus gostos</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Eu gosto de tudo que tem relação com você: suas músicas mais tranquilas, até mesmo suas séries mais pesadas. E claro, sempre lembro de você quando vejo um gato.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 6 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Seus olhos</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Eles são simplesmente lindos e fortes. Toda vez que olho para eles eu me perco e acabo ficando hipnotizado.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 7 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua timidez</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você pode não gostar muito disso às vezes, mas eu gosto. Afinal, estou aqui para te amar por completo.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 8 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua maturidade</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você sempre me escuta, sempre faz questão de entender meus sentimentos e nunca os deixa de lado. Encontrar alguém assim hoje em dia é muito raro.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 9 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Seu humor</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>É muito bom que nós dois temos um humor meio quebrado às vezes. A gente se entende até nas piadas mais aleatórias.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 10 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua doçura</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Você é uma pessoa muito doce. Adora fazer um drama e ser fofa, e eu amo isso. E também come muito açúcar, qualquer dia vai acabar virando um doce.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 11 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Sua presença</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Eu amo estar com você. Mesmo à distância, eu me sinto completo, em paz e feliz. Quero um dia poder sentir você nos meus braços.</p>
+                    </div>
+                </div>
+
+                <!-- Cartão 12 -->
+                <div class="card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <h3>Você</h3>
+                        <span class="card-toggle">+</span>
+                    </div>
+                    <div class="card-content">
+                        <p>Eu amo você por completo. Amo cada detalhe, amo quem você é e quem você vai se tornar um dia. Quero sempre estar com você nessa vida, acompanhando todas as suas mudanças e sempre sendo o primeiro a torcer por você. Eu te amo, minha mulher.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mensagem Final -->
+            <div class="final-message">
+                <p>Eu te amo, minha mulher. 💜</p>
+            </div>
+
+            <!-- Navegação -->
+            <button class="btn-back" onclick="prevPage()">← Voltar</button>
+            <div class="arrow-container" onclick="nextPage()">
+                <div class="arrow animate-arrow"></div>
+                <p class="arrow-text">Próxima</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página 3 - Tempo juntos -->
+    <div class="page page-3">
+        <div class="page-content">
+            <h2 class="page-title">você e minha mulher há:</h2>
+            <div class="timer">
+                <div class="timer-item">
+                    <span id="years">0</span>
+                    <div class="timer-label">anos</div>
+                </div>
+                <div class="timer-item">
+                    <span id="months">0</span>
+                    <div class="timer-label">meses</div>
+                </div>
+                <div class="timer-item">
+                    <span id="days">0</span>
+                    <div class="timer-label">dias</div>
+                </div>
+                <div class="timer-item">
+                    <span id="hours">0</span>
+                    <div class="timer-label">horas</div>
+                </div>
+                <div class="timer-item">
+                    <span id="minutes">0</span>
+                    <div class="timer-label">minutos</div>
+                </div>
+                <div class="timer-item">
+                    <span id="seconds">0</span>
+                    <div class="timer-label">segundos</div>
+                </div>
+            </div>
+            <div class="final-message">
+                <p>eu te amo, minha mulher 💜</p>
+            </div>
+            <button class="btn-back" onclick="prevPage()">← Voltar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
